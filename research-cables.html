@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="ARCHLAB research in scalable robotic systems, teleoperation, robot learning and multi-robot collaboration." name="description"/>
+<title>Cable-Driven Robots | ARCHLAB</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="assets/video-protection.js"></script><script src="assets/research-previews.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap top">
+<a class="brand" href="index.html"><img class="brand-logo" src="assets/archlab-logo.svg" alt="ARCHLAB" width="970" height="220"></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a aria-current="true" href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People &amp; Contact</a></nav>
+</div></header>
+<main class="wrap research-layout" id="main">
+  <header class="intro research-intro">
+    <h1>Cable-Driven Parallel Robots</h1>
+  </header>
+    <aside class="research-sidebar">
+      <details open>
+        <summary>Research topics</summary>
+        <nav aria-label="Research topics">
+          <ul>
+          <li><a href="research.html">Overview</a></li>
+          <li><a href="research-cables.html" aria-current="page">Cable-Driven Robots</a></li>
+          <li><a href="research-teleop.html">Teleoperation &amp; HRI</a></li>
+          <li><a href="research-learning.html">Robot Learning</a></li>
+          <li><a href="research-soft.html">Soft &amp; Compliant Robotics</a></li>
+          <li><a href="research-multibot.html">Multi-Robot Systems</a></li>
+          </ul>
+        </nav>
+      </details>
+      <details open>
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ul>
+          <li><a href="#cables-collide">Cables Collide</a></li>
+          <li><a href="#where-can-it-actually-go">Where Can It Actually Go?</a></li>
+          <li><a href="#verifying-feasibility-along-the-path">Verifying Feasibility Along the Path</a></li>
+          <li><a href="#reconfigure-the-anchors">Reconfigure the Anchors</a></li>
+          <li><a href="#analysing-the-workspace-per-anchor-configuration">Analysing the Workspace per Anchor Configuration</a></li>
+          <li><a href="#high-dimensional-optimisation-of-anchor-placement">High-Dimensional Optimisation of Anchor Placement</a></li>
+          <li><a href="#real-time-computation">Real-Time Computation</a></li>
+          <li><a href="#where-this-is-going">Where This Is Going</a></li>
+          </ul>
+        </nav>
+      </details>
+    </aside>
+    <article class="research-article" id="cable-robots">
+      <div class="topic-body"><div class="flex-hero" style="display: flex; gap: 40px; align-items: center; margin-bottom: 48px">
+<p class="body-text" style="margin-bottom: 0; flex: 1">
+          Cable-driven parallel robots use cables instead of rigid links to move an end-effector through space. They are lightweight, scalable to
+          large workspaces, and capable of exerting high forces — making them well-suited for tasks that conventional robot arms cannot reach. The
+          challenge: cables can only pull, not push. This single constraint shapes everything — from how the robot moves, to where it can go, to how
+          you plan its motions safely.
+        </p>
+<video data-auto-preview poster="assets/video-posters/cable_robot_ur.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="flex-shrink: 0; border-radius: 10px; border: 1px solid var(--divider)" width="360">
+<source src="assets/cable_robot_ur.mp4" type="video/mp4"/>
+</video>
+</div>
+<!-- Step 1 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="cables-collide">The Problem: Cables Collide</h2>
+</div>
+<p class="body-text">
+          When a cable robot moves, its cables sweep through space — and they can collide with obstacles in the environment, or with each other.
+          Unlike a rigid-link arm where the geometry is fixed, cable paths change continuously with the robot's configuration. Planning motions that
+          are both reachable and collision-free is a core unsolved challenge.
+        </p>
+<div class="flex-row" style="display: flex; gap: 12px">
+<div class="img-box-wide" style="flex: 1"><img alt="Cable collision 1" loading="lazy" src="assets/media/mmt_1.gif"/></div>
+<div class="img-box-wide" style="flex: 1"><img alt="Cable collision 2" loading="lazy" src="assets/media/mmt_2.gif"/></div>
+<div style="flex: 1; border-radius: 8px; overflow: hidden">
+<video data-auto-preview poster="assets/video-posters/compressed-cu-brick-sim-1.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<source src="assets/media/compressed-Cu Brick Sim 1.mp4" type="video/mp4"/>
+</video>
+</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="where-can-it-actually-go">Workspace Analysis: Where Can It Actually Go?</h2>
+</div>
+<p class="body-text">
+          Before planning any motion, you need to know what the robot's reachable workspace looks like — accounting for cable tension limits,
+          interference, and force balance. These images show the computed workspace under different cable configurations and constraint conditions.
+        </p>
+<div class="pub-ref" style="margin-bottom: 20px">
+          HH Cheng, D Lau — Ray-based Cable and Obstacle Interference-Free Workspace for Cable-Driven Parallel Robots.
+          <em>Mechanism and Machine Theory</em>, 2022
+        </div>
+<div class="img-grid-5">
+<div class="img-box"><img alt="Workspace 1" loading="lazy" src="assets/media/mmt_10.png"/></div>
+<div class="img-box"><img alt="Workspace 2" loading="lazy" src="assets/media/mmt_11.png"/></div>
+<div class="img-box"><img alt="Workspace 3" loading="lazy" src="assets/media/mmt_12.png"/></div>
+<div class="img-box"><img alt="Workspace 4" loading="lazy" src="assets/media/mmt_13.png"/></div>
+<div class="img-box"><img alt="Workspace 5" loading="lazy" src="assets/media/mmt_14.png"/></div>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; font-style: italic">
+          How obstacles occupy the workspace — the black lines indicate the collision-free regions.
+        </p>
+<div class="flex-row" style="display: flex; gap: 16px; align-items: center; margin-top: 16px">
+<div class="img-box" style="width: 260px; flex-shrink: 0; aspect-ratio: 5/4"><img alt="Cable robot" loading="lazy" src="assets/media/mmt_9.png"/></div>
+<div style="flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px">
+<div class="img-box-wide"><img alt="Workspace boundary 1" loading="lazy" src="assets/media/mmt_3.gif"/></div>
+<div class="img-box-wide"><img alt="Workspace boundary 2" loading="lazy" src="assets/media/mmt_4.gif"/></div>
+</div>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; font-style: italic">
+          How the cable-cable collision workspace boundary (blue dots) looks like.
+        </p>
+<div class="img-grid-4" style="margin-top: 24px">
+<div class="img-box"><img alt="General cable robot 1" loading="lazy" src="assets/media/mmt_8.png"/></div>
+<div class="img-box"><img alt="General cable robot 2" loading="lazy" src="assets/media/mmt_5.gif"/></div>
+<div class="img-box"><img alt="General cable robot 3" loading="lazy" src="assets/media/mmt_6.gif"/></div>
+<div class="img-box"><img alt="General cable robot 4" loading="lazy" src="assets/media/mmt_7.gif"/></div>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; font-style: italic">
+          The method generalises to all types of cable-driven parallel robots and any obstacles that can be described by parametric equations.
+        </p>
+</div>
+<!-- Step 3 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="verifying-feasibility-along-the-path">Verifying Feasibility Along the Path</h2>
+</div>
+<p class="body-text">
+          Knowing the workspace is not enough — you need to verify that the entire planned trajectory satisfies wrench closure (the robot can actually
+          hold the pose) and is free of cable interference. I further develop the ray-based method to analytically check these conditions efficiently
+          along an entire trajectory, enabling real-time verification.
+        </p>
+<div class="img-grid-5">
+<div class="img-box"><img alt="Feasibility check 1" loading="lazy" src="assets/media/ral_1.gif"/></div>
+<div class="img-box"><img alt="Feasibility check 2" loading="lazy" src="assets/media/ral_2.gif"/></div>
+<div class="img-box"><img alt="Feasibility check 3" loading="lazy" src="assets/media/ral_3.gif"/></div>
+<div class="img-box"><img alt="Feasibility check 4" loading="lazy" src="assets/media/ral_4.gif"/></div>
+<div class="img-box"><img alt="Feasibility check 5" loading="lazy" src="assets/media/ral_5.gif"/></div>
+</div>
+<div class="pub-ref">
+          Z Zhang, HH Cheng, D Lau — Efficient Wrench-Closure and Interference-Free Conditions Verification for Cable-Driven Parallel Robot
+          Trajectories Using a Ray-Based Method. <em>IEEE Robotics and Automation Letters</em>, 2019
+        </div>
+<div class="img-grid-4" style="margin-top: 24px">
+<div class="img-box"><img alt="Collision avoidance 1" loading="lazy" src="assets/media/obstacle_avoidance_1.gif"/></div>
+<div class="img-box"><img alt="Collision avoidance 2" loading="lazy" src="assets/media/obstacle_avoidance_2.gif"/></div>
+<div class="img-box"><img alt="Collision avoidance 3" loading="lazy" src="assets/media/obstacle_avoidance_3.gif"/></div>
+<div class="img-box"><img alt="Collision avoidance 4" loading="lazy" src="assets/media/obstacle_avoidance_4.gif"/></div>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="reconfigure-the-anchors">A Better Approach: Reconfigure the Anchors</h2>
+</div>
+<div class="flex-row" style="display: flex; gap: 28px; align-items: flex-start; margin-bottom: 16px">
+<p class="body-text" style="margin-bottom: 0; flex: 1">
+            All of the above assumes fixed cable anchor points. But what if you could move them? A reconfigurable cable robot changes where its cables
+            attach to the frame — effectively giving it a new body for each task. This dramatically expands what the robot can do, but introduces a
+            new question: where should the anchors be?
+          </p>
+<img alt="" loading="lazy" src="assets/media/tro_1.png" style="width: 260px; flex-shrink: 0; border-radius: 8px; border: 1px solid var(--divider); background: var(--card-bg)"/>
+</div>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px">
+<video data-auto-preview poster="assets/video-posters/reconfig_1.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; border-radius: 8px; border: 1px solid var(--divider)">
+<source src="assets/media/reconfig_1.mp4" type="video/mp4"/>
+</video>
+<video data-auto-preview poster="assets/video-posters/reconfig_2.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; border-radius: 8px; border: 1px solid var(--divider)">
+<source src="assets/media/reconfig_2.mp4" type="video/mp4"/>
+</video>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="analysing-the-workspace-per-anchor-configuration">Analysing the Workspace per Anchor Configuration</h2>
+</div>
+<p class="body-text">
+          For each possible anchor placement, the robot has a different reachable workspace. We can analytically find how their workspace looks like
+          in reverse.
+        </p>
+<img alt="" loading="lazy" src="assets/media/cable_con_1.png" style="width: 100%; border-radius: 8px; border: 1px solid var(--divider); margin-top: 8px"/>
+<div class="pub-ref" style="margin-top: 16px">
+          HH Cheng, D Lau, J Hughes — Determining Feasible Cable Attachment Locations for Cable-Driven Parallel Robots.
+          <em>Cable-Driven Parallel Robots (CableCon)</em>, 2025
+        </div>
+</div>
+<!-- Step 6 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="high-dimensional-optimisation-of-anchor-placement">High-Dimensional Optimisation of Anchor Placement</h2>
+</div>
+<p class="body-text">
+          Choosing the best anchor positions is a high-dimensional optimisation problem — the search space grows exponentially with the number of
+          cables and degrees of freedom. I developed the first analytical framework for optimising cable attachment locations across varying workspace
+          conditions, providing a systematic solution rather than trial-and-error.
+        </p>
+<video data-auto-preview poster="assets/video-posters/compressed-tro-1.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; border-radius: 8px; border: 1px solid var(--divider); margin-top: 8px">
+<source src="assets/media/compressed-Tro 1.mp4" type="video/mp4"/>
+</video>
+<div class="pub-ref" style="margin-top: 16px">
+          HH Cheng, D Lau — Cable Attachment Optimization for Reconfigurable Cable-Driven Parallel Robots Based on Various Workspace Conditions.
+          <em>IEEE Transactions on Robotics</em>, 2023
+        </div>
+</div>
+<!-- Step 7 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="real-time-computation">The Real-World Challenge: Real-Time Computation</h2>
+</div>
+<p class="body-text">
+          In practice, a reconfigurable cable robot needs to make reconfiguration decisions during operation — not just at design time. This demands
+          algorithms fast enough to run in real time, which is far more demanding than offline optimisation. These results show early progress toward
+          real-time anchor reconfiguration planning.
+        </p>
+<div class="img-grid-4">
+<div class="img-box"><img alt="Real-time reconfiguration 1" loading="lazy" src="assets/media/new_tro_1.gif"/></div>
+<div class="img-box"><img alt="Real-time reconfiguration 2" loading="lazy" src="assets/media/new_tro_2.gif"/></div>
+<div class="img-box"><img alt="Real-time reconfiguration 3" loading="lazy" src="assets/media/new_tro_3.gif"/></div>
+<div class="img-box"><img alt="Real-time reconfiguration 4" loading="lazy" src="assets/media/new_tro_4.gif"/></div>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; font-style: italic">Under preparation.</p>
+</div>
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="where-this-is-going">Where This Is Going</h2>
+</div>
+<p class="body-text">Two ongoing research directions building on this foundation:</p>
+<div class="ongoing-card">
+<h3 class="ongoing-title">Real-Time Reconfigurable Cable Robot Action Planning</h3>
+<div class="ongoing-desc">
+            Developing planning algorithms that can decide, in real time, whether and how to reconfigure anchor positions during task execution —
+            enabling truly adaptive cable robots that respond to changing environments.
+          </div>
+</div>
+<div class="ongoing-card">
+<h3 class="ongoing-title">Force-Based Calibration of Anchoring Point Position</h3>
+<div class="ongoing-desc">
+            In practice, cable anchor positions are never perfectly known. This work uses measured cable forces to infer and correct anchor positions
+            in situ — closing the loop between the physical robot and its model.
+          </div>
+</div>
+</div>
+</div>
+    </article>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="index.html"><span class="arch-wordmark"><span class="arch-initial">ARCH</span>LAB</span></a><a href="mailto:hunghon@ualberta.ca">hunghon@ualberta.ca</a></div></footer>
+</body>
+</html>

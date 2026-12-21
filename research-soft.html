@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="ARCHLAB research in scalable robotic systems, teleoperation, robot learning and multi-robot collaboration." name="description"/>
+<title>Soft &amp; Compliant Robotics | ARCHLAB</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="assets/video-protection.js"></script><script src="assets/research-previews.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap top">
+<a class="brand" href="index.html"><img class="brand-logo" src="assets/archlab-logo.svg" alt="ARCHLAB" width="970" height="220"></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a aria-current="true" href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People &amp; Contact</a></nav>
+</div></header>
+<main class="wrap research-layout" id="main">
+  <header class="intro research-intro">
+    <h1>Soft &amp; Compliant Robotic Systems</h1>
+  </header>
+    <aside class="research-sidebar">
+      <details open>
+        <summary>Research topics</summary>
+        <nav aria-label="Research topics">
+          <ul>
+          <li><a href="research.html">Overview</a></li>
+          <li><a href="research-cables.html">Cable-Driven Robots</a></li>
+          <li><a href="research-teleop.html">Teleoperation &amp; HRI</a></li>
+          <li><a href="research-learning.html">Robot Learning</a></li>
+          <li><a href="research-soft.html" aria-current="page">Soft &amp; Compliant Robotics</a></li>
+          <li><a href="research-multibot.html">Multi-Robot Systems</a></li>
+          </ul>
+        </nav>
+      </details>
+      <details open>
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ul>
+          <li><a href="#learning-from-human-fingers">Learning from Human Fingers</a></li>
+          <li><a href="#soft-exoskeletons-for-human-interaction">Soft Exoskeletons for Human Interaction</a></li>
+          <li><a href="#lattice-structure-musculoskeletal-robots">Lattice Structure Musculoskeletal Robots</a></li>
+          <li><a href="#where-this-is-going">Where This Is Going</a></li>
+          </ul>
+        </nav>
+      </details>
+    </aside>
+    <article class="research-article" id="soft-robots">
+      <div class="topic-body"><p class="body-text" style="margin-bottom: 48px">
+        Rigid robots are strong and precise, but they interact with the world in one mode: hard contact. Soft robots offer something different —
+        bodies that deform, conform, and absorb, making contact that is inherently safe and adaptable. The challenge is that softness without
+        structure is just floppiness. This work is about designing the geometry of soft materials so their compliance is programmable: deforming in
+        exactly the directions and magnitudes you want, while resisting in others.
+      </p>
+<!-- Step 1: Dexterous Gripper -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="learning-from-human-fingers">Dexterous Soft Gripping: Learning from Human Fingers</h2>
+</div>
+<p class="body-text">
+          Human fingers are extraordinarily capable because they combine compliance with geometry — curved surfaces, distributed contact, and the
+          ability to wrap around objects. The Offset Trimmed Helicoid (OTH) gripper replicates this principle in a three-finger soft structure. Each
+          finger follows a helicoid geometry that produces natural, finger-like curling under actuation, enabling dexterous grasps and soft, safe
+          contact — the kind of interaction required for handling delicate objects or working alongside humans.
+        </p>
+<div class="media-box">
+<video data-auto-preview poster="assets/video-posters/icra_1.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none">
+<source src="assets/media/icra_1.mp4" type="video/mp4"/>
+</video>
+</div>
+<div class="pub-ref">
+          Q Guan, HH Cheng, J Hughes — Dexterous Three-Finger Gripper based on Offset Trimmed Helicoids (OTHs).
+          <em>IEEE International Conference on Robotics and Automation (ICRA)</em>, 2025
+        </div>
+</div>
+<!-- Step 2: Exoskeleton -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="soft-exoskeletons-for-human-interaction">Scaling Up: Soft Exoskeletons for Human Interaction</h2>
+</div>
+<p class="body-text">
+          The same structural principles that make a gripper safe to grasp with also make a wearable structure safe to wear. A soft exoskeleton built
+          from the similar design can conform to the human body, deliver assistive forces, and absorb impacts — without the rigid shells and hard
+          hinges of traditional exoskeletons that constrain natural movement. This extends the reach of soft robotics from manipulation to human
+          augmentation: wearable structures that assist, protect, and interface directly with the body, as well as providing a compliant body for
+          mobile manipulators that can work safely alongside people.
+        </p>
+<div class="media-box" style="max-width: 560px">
+<img alt="Soft exoskeleton concept" loading="lazy" src="assets/media/exoskeleton.png" style="width: 100%; height: 100%; object-fit: contain"/>
+</div>
+</div>
+<!-- Step 3: Lattice Structure -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="lattice-structure-musculoskeletal-robots">Programmable Compliance: Lattice Structure Musculoskeletal Robots</h2>
+</div>
+<div class="flex-hero" style="display: flex; gap: 40px; align-items: center; margin-bottom: 48px">
+<p class="body-text" style="margin-bottom: 0; flex: 1">
+            Beyond individual grippers, the deeper question is: can you design the mechanical behaviour of a soft body from first principles? Lattice
+            structures — periodic geometric networks — make this possible. By varying the topology and anisotropy of the lattice, you control which
+            directions the structure is stiff, which it is compliant, and how it deforms under load. This work shows how programmable lattice geometry
+            can produce musculoskeletal robot bodies that deform in precisely specified ways, opening the door to soft robots whose physical behaviour
+            is engineered rather than discovered by trial and error.
+          </p>
+<div style="
+              flex-shrink: 0;
+              width: 180px;
+              aspect-ratio: 9/16;
+              border-radius: 10px;
+              border: 1px solid var(--divider);
+              overflow: hidden;
+              background: var(--card-bg);
+            ">
+<video data-auto-preview poster="assets/video-posters/science_advance_video_2.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; height: 100%; object-fit: cover">
+<source src="assets/media/science_advance_video_2.mp4" type="video/mp4"/>
+</video>
+</div>
+</div>
+<div style="aspect-ratio: 16/9; border-radius: 8px; border: 1px solid var(--divider); overflow: hidden; background: var(--card-bg)">
+<video data-auto-preview poster="assets/video-posters/science_advance_video_1.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; height: 100%; object-fit: cover">
+<source src="assets/media/science_advance_video_1.mp4" type="video/mp4"/>
+</video>
+</div>
+<div class="pub-ref">
+          Q Guan, B Dai, HH Cheng, J Hughes — Lattice Structure Musculoskeletal Robots: Harnessing Programmable Geometric Topology and Anisotropy.
+          <em>Science Advances</em>, 2025
+        </div>
+<!-- Subsection: Gripper & Sensor -->
+<div style="margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--divider)">
+<div style="font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 12px">
+            Extension Application: Soft Gripper &amp; Sensor
+          </div>
+<div class="flex-row" style="display: flex; gap: 32px; align-items: center">
+<p class="body-text" style="margin-bottom: 0; flex: 1">
+              The same lattice design principles extend directly to functional end-effectors. By tuning the geometric topology, a lattice structure
+              can be designed to conform around an object, grasp it gently, and simultaneously sense contact forces — all without a single rigid
+              component. This makes lattice-based grippers and sensors inherently safe for delicate tasks such as harvesting soft fruit without
+              bruising.
+            </p>
+<img alt="Lattice-based soft gripper and sensor design" loading="lazy" src="assets/media/gripper_design.png" style="flex-shrink: 0; width: 280px; border-radius: 8px; border: 1px solid var(--divider); background: var(--card-bg)"/>
+</div>
+</div>
+</div>
+<!-- Ongoing -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="where-this-is-going">Where This Is Going</h2>
+</div>
+<p class="body-text">Ongoing work extending the lattice structure framework:</p>
+<div class="ongoing-card">
+<h3 class="ongoing-title">Muscle-Like Soft Robot</h3>
+<div class="ongoing-desc">
+            Extending the programmable lattice approach to structures that contract and extend like biological muscle — including muscle-like
+            structures in the human body capable of complex, multi-axis deformation. This work is currently under review.
+          </div>
+</div>
+<div class="future-card">
+<h3 class="ongoing-title">
+First Wearable Soft Exoskeleton &amp; Mobile Soft
+            Manipulator
+          </h3>
+<div class="ongoing-desc">
+            Realising the first fully wearable soft exoskeleton and a mobile soft manipulator built on the same compliant structural principles —
+            enabling safe physical human-robot interaction for both assistive and manipulation tasks. Under preparation.
+          </div>
+</div>
+</div>
+</div>
+    </article>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="index.html"><span class="arch-wordmark"><span class="arch-initial">ARCH</span>LAB</span></a><a href="mailto:hunghon@ualberta.ca">hunghon@ualberta.ca</a></div></footer>
+</body>
+</html>

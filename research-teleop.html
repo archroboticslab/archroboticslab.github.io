@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="ARCHLAB research in scalable robotic systems, teleoperation, robot learning and multi-robot collaboration." name="description"/>
+<title>Teleoperation &amp; HRI | ARCHLAB</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="assets/video-protection.js"></script><script src="assets/research-previews.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap top">
+<a class="brand" href="index.html"><img class="brand-logo" src="assets/archlab-logo.svg" alt="ARCHLAB" width="970" height="220"></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a aria-current="true" href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People &amp; Contact</a></nav>
+</div></header>
+<main class="wrap research-layout" id="main">
+  <header class="intro research-intro">
+    <h1>Teleoperation &amp; Human-Robot Interaction</h1>
+  </header>
+    <aside class="research-sidebar">
+      <details open>
+        <summary>Research topics</summary>
+        <nav aria-label="Research topics">
+          <ul>
+          <li><a href="research.html">Overview</a></li>
+          <li><a href="research-cables.html">Cable-Driven Robots</a></li>
+          <li><a href="research-teleop.html" aria-current="page">Teleoperation &amp; HRI</a></li>
+          <li><a href="research-learning.html">Robot Learning</a></li>
+          <li><a href="research-soft.html">Soft &amp; Compliant Robotics</a></li>
+          <li><a href="research-multibot.html">Multi-Robot Systems</a></li>
+          </ul>
+        </nav>
+      </details>
+      <details open>
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ul>
+          <li><a href="#full-6-dof-control">Full 6-DoF Control</a></li>
+          <li><a href="#commanding-redundant-joints">Commanding Redundant Joints</a></li>
+          <li><a href="#haptic-feedback">Haptic Feedback</a></li>
+          <li><a href="#where-this-is-going">Where This Is Going</a></li>
+          </ul>
+        </nav>
+      </details>
+    </aside>
+    <article class="research-article" id="teleoperation">
+      <div class="topic-body"><div class="flex-hero" style="display: flex; gap: 40px; align-items: center; margin-bottom: 48px">
+<p class="body-text" style="margin-bottom: 0; flex: 1">
+          The most important property of any teleoperation system is <strong style="color: #e05252">intuitive control</strong>. Teleoperation is the
+          key that opens environments beyond human reach — surgical cavities, hazardous sites, large structures no hand could navigate directly. But
+          this only works if the operator can focus entirely on the task, not on the interface. And once you have genuinely intuitive control, it
+          unlocks everything else: robot learning from human demonstration, soft and reconfigurable bodies that a human can still command naturally,
+          and multi-arm systems that one person can supervise.
+        </p>
+<video data-auto-preview poster="assets/video-posters/teleop_2.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="flex-shrink: 0; border-radius: 10px; border: 1px solid var(--divider)" width="340">
+<source src="assets/teleop_2.mp4" type="video/mp4"/>
+</video>
+</div>
+<!-- Cross-links -->
+<p style="font-size: 14px; color: var(--text-muted); margin-bottom: 4px">Intuitive control is the foundation for:</p>
+<div class="cross-link-grid">
+<a class="cross-link-card" href="research-learning.html">
+<span class="cross-link-tag">Robot Learning</span>
+<div class="cross-link-title">Learning on Physically Adaptive Systems</div>
+<div class="cross-link-desc">
+            Human demonstrations become training data — only possible when control is natural enough to capture intent.
+          </div>
+<span class="cross-link-arrow">Explore → </span>
+</a>
+<a class="cross-link-card" href="research-soft.html">
+<span class="cross-link-tag">Soft Robotics</span>
+<div class="cross-link-title">Soft &amp; Compliant Robotic Systems</div>
+<div class="cross-link-desc">
+            Compliant bodies behave differently under force — the interface must translate human intent across that gap.
+          </div>
+<span class="cross-link-arrow">Explore → </span>
+</a>
+<a class="cross-link-card" href="research-multibot.html">
+<span class="cross-link-tag">Multi-Robot Systems</span>
+<div class="cross-link-title">Multi-Robot Collaboration</div>
+<div class="cross-link-desc">One human supervising many arms requires control abstractions that scale without growing cognitive load.</div>
+<span class="cross-link-arrow">Explore → </span>
+</a>
+</div>
+<!-- Step 1 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="full-6-dof-control">The Foundation: Full 6-DoF Control</h2>
+</div>
+<p class="body-text">
+          The minimum requirement for any meaningful teleoperation is full six-degree-of-freedom control — position and orientation, simultaneously,
+          with a single hand. Achieving this intuitively means the mapping from hand motion to robot motion must feel direct and transparent, with no
+          perceptible lag or axis confusion. This work develops a compact teleoperation controller that delivers full 6-DoF input while remaining
+          small enough for surgical-scale tasks, validated across large-scale cable robot platforms.
+        </p>
+<div class="img-grid-2">
+<div style="aspect-ratio: 16/9; border-radius: 8px; border: 1px solid var(--divider); overflow: hidden; background: var(--card-bg)">
+<video data-auto-preview poster="assets/video-posters/compressed-temch-paper-compressed.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; height: 100%; object-fit: cover">
+<source src="assets/media/compressed-Temch Paper Compressed.mp4" type="video/mp4"/>
+</video>
+</div>
+<div style="aspect-ratio: 16/9; border-radius: 8px; border: 1px solid var(--divider); overflow: hidden; background: var(--card-bg)">
+<video data-auto-preview poster="assets/video-posters/soft_arm_teleop.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; height: 100%; object-fit: cover">
+<source src="assets/media/soft_arm_teleop.mp4" type="video/mp4"/>
+</video>
+</div>
+</div>
+<div class="pub-ref">
+          HH Cheng, J Hughes — 8-DoFs Cable Driven Parallel Robots for Bimanual Teleoperation. <em>IEEE/ASME Transactions on Mechatronics</em>,
+          2025<br/>
+          Q Guan, HH Cheng, B Dai, J Hughes — Control the Soft Robot Arm with its Physical Twin.
+          <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 2025
+        </div>
+</div>
+<!-- Step 2 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="commanding-redundant-joints">Beyond 6-DoF: Commanding Redundant Joints</h2>
+</div>
+<p class="body-text">
+          A 6-DoF input fully specifies end-effector pose — but many real robots have more joints than that. Redundant degrees of freedom allow the
+          robot to change its elbow posture, avoid obstacles, or optimise joint limits while holding the same tip position. The challenge is giving
+          the human a natural way to command this extra freedom without breaking the simplicity of the core interface. The idea is to extend the
+          control framework to handle redundancy resolution, letting the operator influence arm configuration without thinking in joint angles.
+        </p>
+<div class="img-grid-2">
+<video data-auto-preview poster="assets/video-posters/npj_1.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; border-radius: 8px; border: 1px solid var(--divider)">
+<source src="assets/media/npj_1.mp4" type="video/mp4"/>
+</video>
+<video data-auto-preview poster="assets/video-posters/blured_wbcd.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; border-radius: 8px; border: 1px solid var(--divider)">
+<source src="assets/media/blured_wbcd.mp4" type="video/mp4"/>
+</video>
+</div>
+<div class="pub-ref">
+          HH Cheng, J Hughes — Enhancing Bimanual Teleoperation with Variable Shoulder Distance: Manipulation in Varying-Scale of Applications.
+          <em>npj Robotics</em>, 2025
+        </div>
+</div>
+<!-- Step 3 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="haptic-feedback">Closing the Loop: Haptic Feedback</h2>
+</div>
+<p class="body-text">
+          Vision alone is not enough. When a surgical instrument contacts tissue, or a cable robot reaches a tension limit, the operator needs to feel
+          it — as they may not see it. Haptic feedback closes the sensory loop and makes remote manipulation feel grounded in physical reality. In
+          this system, force feedback is already integrated, so the controller operates as a two-way channel: intent flows to the robot, and contact
+          information flows back to the human hand.
+        </p>
+<div style="
+            background: var(--card-bg);
+            border: 1px solid var(--divider);
+            border-radius: 10px;
+            padding: 28px 32px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+          ">
+<div>
+<div style="font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 6px">Force Feedback Integration</div>
+<div style="font-size: 13px; color: var(--text-dim); line-height: 1.7">
+              Implemented on the teleoperation device, with haptic feedback already integrated to render contact and force information back to the
+              operator.
+            </div>
+</div>
+</div>
+</div>
+<!-- Future directions -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="where-this-is-going">Where This Is Going</h2>
+</div>
+<p class="body-text">Three directions on the horizon that build directly on this foundation:</p>
+<div class="future-card">
+<h3 class="ongoing-title">
+VR Vision &amp; Immersive Telepresence
+          </h3>
+<div class="ongoing-desc">
+            Pairing the teleoperation controller with stereoscopic VR headsets to give the operator a first-person view from the robot's perspective.
+            The goal is to recreate the sensation of being physically present at the robot's location — critical for surgical and inspection tasks
+            where spatial depth perception matters.
+          </div>
+</div>
+<div class="future-card">
+<h3 class="ongoing-title">Adaptive User Interfaces</h3>
+<div class="ongoing-desc">
+            Control interfaces that adjust to the user — presenting different levels of abstraction for novice vs. expert operators, switching
+            autonomy levels dynamically, and surfacing only the information relevant to the current task phase. The aim is a system that grows with
+            the operator rather than forcing them to adapt to it.
+          </div>
+</div>
+<div class="future-card">
+<h3 class="ongoing-title">
+Finger &amp; Hand Feedback Glove
+          </h3>
+<div class="ongoing-desc">
+            Extending haptic feedback beyond the wrist to individual fingers — a instrumented glove that renders contact forces and texture at the
+            fingertip level, enabling dexterous manipulation tasks where whole-hand feel matters as much as gross position control.
+          </div>
+</div>
+</div>
+</div>
+    </article>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="index.html"><span class="arch-wordmark"><span class="arch-initial">ARCH</span>LAB</span></a><a href="mailto:hunghon@ualberta.ca">hunghon@ualberta.ca</a></div></footer>
+</body>
+</html>

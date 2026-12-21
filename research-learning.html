@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="ARCHLAB research in scalable robotic systems, teleoperation, robot learning and multi-robot collaboration." name="description"/>
+<title>Robot Learning | ARCHLAB</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="assets/video-protection.js"></script><script src="assets/research-previews.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap top">
+<a class="brand" href="index.html"><img class="brand-logo" src="assets/archlab-logo.svg" alt="ARCHLAB" width="970" height="220"></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a aria-current="true" href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People &amp; Contact</a></nav>
+</div></header>
+<main class="wrap research-layout" id="main">
+  <header class="intro research-intro">
+    <h1>Learning on Physically Adaptive Systems</h1>
+  </header>
+    <aside class="research-sidebar">
+      <details open>
+        <summary>Research topics</summary>
+        <nav aria-label="Research topics">
+          <ul>
+          <li><a href="research.html">Overview</a></li>
+          <li><a href="research-cables.html">Cable-Driven Robots</a></li>
+          <li><a href="research-teleop.html">Teleoperation &amp; HRI</a></li>
+          <li><a href="research-learning.html" aria-current="page">Robot Learning</a></li>
+          <li><a href="research-soft.html">Soft &amp; Compliant Robotics</a></li>
+          <li><a href="research-multibot.html">Multi-Robot Systems</a></li>
+          </ul>
+        </nav>
+      </details>
+      <details open>
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ul>
+          <li><a href="#from-demonstration-to-autonomous-policy">From Demonstration to Autonomous Policy</a></li>
+          <li><a href="#learning-with-minimal-human-intervention">Learning with Minimal Human Intervention</a></li>
+          <li><a href="#human-robot-collaboration">Human–Robot Collaboration</a></li>
+          <li><a href="#where-this-is-going">Where This Is Going</a></li>
+          </ul>
+        </nav>
+      </details>
+    </aside>
+    <article class="research-article" id="robot-learning">
+      <div class="topic-body"><p class="body-text" style="margin-bottom: 48px">
+        Many manipulation tasks are too complex to hand-code: the behaviour is implicit, the state space too high-dimensional, or the environment too
+        variable for classical controllers. Learning-based methods are one of the solutions — but they need data, and good data requires good control.
+        Once a <a href="research-teleop.html" style="color: var(--accent); text-decoration: none">teleoperation platform</a> is in place, it becomes a
+        data collection engine. Human demonstrations captured through teleoperation feed imitation learning pipelines, and the resulting policies can
+        execute tasks autonomously — closing the loop from human intent to robot behaviour.
+      </p>
+<!-- Step 1 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="from-demonstration-to-autonomous-policy">From Demonstration to Autonomous Policy</h2>
+</div>
+<p class="body-text">
+          A wide range of manipulation tasks — harvesting, inspection, leaf removal, monitoring, trimming, seeding — can be learned from human
+          demonstrations and executed autonomously by a policy model. Compared to traditional visual servoing approaches, learning-based policies
+          carry more implicit decision-making capacity: they generalise across object appearance, position variation, and scene complexity without
+          explicit programming.
+        </p>
+<!-- 6-task grid -->
+<div class="task-grid">
+<div class="task-cell">
+<video data-auto-preview poster="assets/video-posters/harvesting.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/harvesting.mp4" type="video/mp4"/></video>
+<span class="task-label">Harvesting</span>
+</div>
+<div class="task-cell">
+<video data-auto-preview poster="assets/video-posters/inspection.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/inspection.mp4" type="video/mp4"/></video>
+<span class="task-label">Inspection</span>
+</div>
+<div class="task-cell">
+<video data-auto-preview poster="assets/video-posters/leaf_remove.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/leaf_remove.mp4" type="video/mp4"/></video>
+<span class="task-label">Leaf Removal</span>
+</div>
+<div class="task-cell">
+<video data-auto-preview poster="assets/video-posters/monitoring.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/monitoring.mp4" type="video/mp4"/></video>
+<span class="task-label">Monitoring</span>
+</div>
+<div class="task-cell">
+<video data-auto-preview poster="assets/video-posters/trimming.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/trimming.mp4" type="video/mp4"/></video>
+<span class="task-label">Trimming</span>
+</div>
+<div class="task-cell">
+<video data-auto-preview poster="assets/video-posters/seeding.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/seeding.mp4" type="video/mp4"/></video>
+<span class="task-label">Seeding</span>
+</div>
+</div>
+<div class="vs-divider">vs. traditional visual servoing</div>
+<div class="flex-row" style="display: flex; gap: 16px; align-items: flex-start">
+<div style="flex: 1">
+<div class="sub-label">Traditional: YOLO-based visual servoing</div>
+<div class="media-box">
+<video data-auto-preview poster="assets/video-posters/cafe_harvesting_yolo.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/cafe_harvesting_yolo.mp4" type="video/mp4"/></video>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; line-height: 1.6">
+              Detects objects and moves to them — but decisions are explicit and brittle to distribution shift.
+            </p>
+</div>
+<div style="flex: 1">
+<div class="sub-label">Learning-based: autonomous object clearing</div>
+<div class="media-box">
+<video data-auto-preview poster="assets/video-posters/lab_testx10speed.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/lab_testx10speed.mp4" type="video/mp4"/></video>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; line-height: 1.6">
+              The policy autonomously clears every object it has learned — no explicit object list or sequencing rules needed.
+            </p>
+</div>
+</div>
+<div style="margin-top: 24px">
+<div class="sub-label">Robustness to environment changes</div>
+<div class="media-box">
+<video data-auto-preview poster="assets/video-posters/flashing_light.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/flashing_light.mp4" type="video/mp4"/></video>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; line-height: 1.6">
+            Under an architecture designed to minimise sensitivity to environment variation, the policy remains stable under severe lighting
+            disturbances.
+          </p>
+</div>
+<div class="pub-ref">HH Cheng, C Pan, A Desogus, Q Guan, L Sutter, J Hughes. <a href="publications.html#cheng2026tase">Vision-Guided Agricultural Tasks with Diffusion-Based Motion Learning Using a Human-Robot Collaborative System</a>. <em>IEEE Transactions on Automation Science and Engineering (T-ASE)</em>, 2026 (accepted).</div>
+</div>
+<!-- Step 2 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="learning-with-minimal-human-intervention">Online Correction: Learning with Minimal Human Intervention</h2>
+</div>
+<p class="body-text">
+          No policy is perfect from the start. When a robot fails — because the environment shifted, the training data was insufficient, or the task
+          varied — the natural response is to dump more data and retrain. This work proposes a more efficient path: a human observes the failure,
+          provides the minimal corrective input needed, and the robot continues autonomously. The result is an online learning loop that recovers from
+          failures far more efficiently than passive data accumulation.
+        </p>
+<div class="img-grid-2">
+<div>
+<div class="media-box">
+<video data-auto-preview poster="assets/video-posters/iros_online_correction_1.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/iros_online_correction_1.mp4" type="video/mp4"/></video>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; line-height: 1.6">
+              A human provides minimal corrective guidance the moment the robot reaches its limit.
+            </p>
+</div>
+<div>
+<div class="media-box">
+<video data-auto-preview poster="assets/video-posters/iros_online_correction_2.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/iros_online_correction_2.mp4" type="video/mp4"/></video>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; line-height: 1.6">
+              After targeted correction, success rate exceeds what random data collection achieves with far more data.
+            </p>
+</div>
+</div>
+<div class="pub-ref">
+          C Pan, HH Cheng, J Hughes — Online Imitation Learning for Manipulation via Decaying Relative Correction through Teleoperation.
+          <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 2025
+        </div>
+</div>
+<!-- Step 3 -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="human-robot-collaboration">Human–Robot Collaboration</h2>
+</div>
+<p class="body-text">
+          Autonomy and human control are not opposites — they exist on a spectrum. The most capable systems know when to act alone and when to defer.
+          This demonstrates a robot that operates autonomously while remaining aware of human presence and intent, adjusting its behaviour to
+          collaborate naturally in a shared workspace.
+        </p>
+<div class="media-box">
+<video data-auto-preview poster="assets/video-posters/cafe_human_robot_interaction.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none"><source src="assets/media/cafe_human_robot_interaction.mp4" type="video/mp4"/></video>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; font-style: italic; line-height: 1.6">
+          The right arm is human-controlled via teleoperation; the left arm runs the same autonomous policy as above — both operating simultaneously
+          in a shared workspace.
+        </p>
+</div>
+<!-- Future -->
+<div class="story-section">
+<div class="step-label">
+<h2 class="step-title" id="where-this-is-going">Where This Is Going</h2>
+</div>
+<p class="body-text">Three directions building on this foundation:</p>
+<div class="ongoing-card">
+<h3 class="ongoing-title">
+Robot-Assisted Teleoperation
+          </h3>
+<div class="ongoing-desc">
+            Instead of the human controlling everything, the robot understands the task and scene — and predicts what the operator is trying to do. It
+            offers assistive corrections in real time, reducing cognitive load and improving precision. The human stays in control, but the robot
+            becomes a co-pilot rather than a passive tool.
+          </div>
+</div>
+<div class="ongoing-card">
+<h3 class="ongoing-title">Learning the Morphing Body</h3>
+<div class="ongoing-desc">
+            Rather than learning to complete a specific task, the robot learns what its own body is capable of — and how to reconfigure it to best
+            suit the task at hand. This is particularly relevant for reconfigurable cable robots, where the physical structure itself is a design
+            variable. The policy learns the body, not just the behaviour.
+          </div>
+</div>
+<div class="future-card">
+<h3 class="ongoing-title">
+Foundation Models for Large-Scale Manipulation
+          </h3>
+<div class="ongoing-desc">
+            Cable robots and multi-arm systems operate over workspaces too large and too varied for task-specific policies. The goal is a foundation
+            model that understands spatial task context at scale — one that can reason about where to go, what to grasp, and how to coordinate across
+            a large workspace, enabling zero-shot or few-shot adaptation to new environments and tasks without retraining from scratch. Under
+            preparation.
+          </div>
+</div>
+</div>
+</div>
+    </article>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="index.html"><span class="arch-wordmark"><span class="arch-initial">ARCH</span>LAB</span></a><a href="mailto:hunghon@ualberta.ca">hunghon@ualberta.ca</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="ARCHLAB research in scalable robotic systems, teleoperation, robot learning and multi-robot collaboration." name="description"/>
+<title>Multi-Robot Systems | ARCHLAB</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="assets/video-protection.js"></script><script src="assets/research-previews.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap top">
+<a class="brand" href="index.html"><img class="brand-logo" src="assets/archlab-logo.svg" alt="ARCHLAB" width="970" height="220"></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a aria-current="true" href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People &amp; Contact</a></nav>
+</div></header>
+<main class="wrap research-layout" id="main">
+  <header class="intro research-intro">
+    <h1>Multi-Robot Collaboration</h1>
+  </header>
+    <aside class="research-sidebar">
+      <details open>
+        <summary>Research topics</summary>
+        <nav aria-label="Research topics">
+          <ul>
+          <li><a href="research.html">Overview</a></li>
+          <li><a href="research-cables.html">Cable-Driven Robots</a></li>
+          <li><a href="research-teleop.html">Teleoperation &amp; HRI</a></li>
+          <li><a href="research-learning.html">Robot Learning</a></li>
+          <li><a href="research-soft.html">Soft &amp; Compliant Robotics</a></li>
+          <li><a href="research-multibot.html" aria-current="page">Multi-Robot Systems</a></li>
+          </ul>
+        </nav>
+      </details>
+      <details open>
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ul>
+          <li><a href="#each-platform-plays-a-distinct-role">Each platform plays a distinct role</a></li>
+          </ul>
+        </nav>
+      </details>
+    </aside>
+    <article class="research-article" id="multi-robot">
+      <div class="topic-body"><div class="flex-hero" style="display: flex; gap: 40px; align-items: center; margin-bottom: 48px">
+<p class="body-text" style="margin-bottom: 0; flex: 1">
+          No single robot design is optimal for every part of a task. A cable robot can cover a large workspace but lacks fine dexterity. A robotic
+          arm is precise but immobile. A humanoid can navigate human-scale environments. A drone can fly into spaces nothing else can reach. The idea
+          behind heterogeneous multi-robot systems is to leverage the complementary strengths of each platform — combining them into a single
+          collaborative system that is more capable than the sum of its parts, under shared autonomy and coordinated control.
+        </p>
+<div style="
+            flex-shrink: 0;
+            width: 340px;
+            aspect-ratio: 16/9;
+            border-radius: 10px;
+            border: 1px solid var(--divider);
+            overflow: hidden;
+            background: var(--card-bg);
+          ">
+<video data-auto-preview poster="assets/video-posters/cafe_on_cable.webp" controls="" controlslist="nodownload noremoteplayback" disablepictureinpicture="" muted="" playsinline="" preload="none" style="width: 100%; height: 100%; object-fit: cover">
+<source src="assets/cafe_on_cable.mp4" type="video/mp4"/>
+</video>
+</div>
+</div>
+<!-- Robot roles -->
+<h2 id="each-platform-plays-a-distinct-role" style="font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 20px">Each platform plays a distinct role</h2>
+<div class="robot-grid">
+<div class="robot-card">
+<h3 class="robot-card-title">Cable Robot</h3>
+<div class="robot-card-desc">
+            Covers large workspaces that no fixed arm can reach. Responsible for high-level transport — moving payloads or other robots across the
+            full operational area.
+          </div>
+<span class="robot-card-role">Large-space transport</span>
+</div>
+<div class="robot-card">
+<h3 class="robot-card-title">Robotic Arms (multi-arm)</h3>
+<div class="robot-card-desc">
+            Mounted on or deployed near the cable robot, these handle fine dexterous manipulation in small local areas — tasks that require precision
+            beyond what a cable system can provide.
+          </div>
+<span class="robot-card-role">Dexterous local manipulation</span>
+</div>
+<div class="robot-card">
+<h3 class="robot-card-title">Humanoid / Mobile Bimanual Robot</h3>
+<div class="robot-card-desc">
+            Operates in the interface zone between robot and human — environments designed for people. Can handle tasks that require human-scale
+            reach, upright posture, or social proximity.
+          </div>
+<span class="robot-card-role">Human-scale environments</span>
+</div>
+<div class="robot-card">
+<h3 class="robot-card-title">Drone / Small Mobile Robot</h3>
+<div class="robot-card-desc">
+            Flies or navigates into narrow spaces unreachable by larger platforms. Provides additional viewpoints for perception, inspection, or
+            situational awareness across the whole system.
+          </div>
+<span class="robot-card-role">Narrow access · extra perception</span>
+</div>
+</div>
+<!-- Mobile bimanual image -->
+<div style="margin-top: 8px">
+<div style="border-radius: 8px; border: 1px solid var(--divider); overflow: hidden; background: var(--card-bg)">
+<img alt="Mobile bimanual robot" loading="lazy" src="assets/mobile-bimanual.webp" style="width: 100%; display: block; object-fit: contain"/>
+</div>
+<p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; font-style: italic">
+          A mobile bimanual platform — operating at the intersection of human-scale reach and robotic precision.
+        </p>
+</div>
+<!-- Coming soon -->
+<div class="coming-soon-banner">
+<p>
+          This research direction is under active investigation. A detailed breakdown of the coordination framework, shared autonomy architecture, and
+          experimental results will be published here soon.
+        </p>
+</div>
+</div>
+    </article>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="index.html"><span class="arch-wordmark"><span class="arch-initial">ARCH</span>LAB</span></a><a href="mailto:hunghon@ualberta.ca">hunghon@ualberta.ca</a></div></footer>
+</body>
+</html>
